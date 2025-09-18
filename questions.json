@@ -1,0 +1,247 @@
+{
+  "heading": "Syllables",
+  "topics": [
+    {
+      "heading": "Syllables",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Hear the word and count the syllables.<br><img width='30%' src='./assests/images/question/pizza.png'><br>",
+    "questionSound": "./assests/sounds/pizza.mp3",
+    "options": [
+      { "text": "1", "sound": "" },
+      { "text": "2", "sound": "" },
+      { "text": "3", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "The word \"sun\" has two syllables.",
+    "questionSound": "",
+    "options": [
+      { "text": "True", "sound": "" },
+      { "text": "False", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Fill in the blank: The word \"butterfly\" has ____ syllables.",
+    "questionSound": "",
+    "options": [
+      { "text": "3", "sound": "" },
+      { "text": "4", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Hear the word and choose the correct spelling. <br><img width='30%' src='./assests/images/question/turtle.png'><br>",
+    "questionSound": "./assests/sounds/turtle.mp3",
+    "options": [
+      { "text": "Total", "sound": "" },
+      { "text": "Turtle", "sound": "" },
+      { "text": "Tutal", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Hear the word and count the syllables.<br><img width='30%' src='./assests/images/question/balloon.png'><br>",
+    "questionSound": "./assests/sounds/balloon.mp3",
+    "options": [
+      { "text": "1", "sound": "" },
+      { "text": "2", "sound": "" },
+      { "text": "3", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Fill in the blank: The word \"hat\" has ____ syllable(s).",
+    "questionSound": "",
+    "options": [
+      { "text": "1", "sound": "" },
+      { "text": "2", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Which word has 3 syllables?",
+    "questionSound": "",
+    "options": [
+      { "text": "cat", "sound": "" },
+      { "text": "puppy", "sound": "" },
+      { "text": "kangaroo", "sound": "" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "How many syllables are in the word \"pencil\"?",
+    "questionSound": "",
+    "options": [
+      { "text": "1", "sound": "" },
+      { "text": "2", "sound": "" },
+      { "text": "3", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Hear the word and choose the correct spelling.",
+    "questionSound": "./assests/sounds/colour.mp3",
+    "options": [
+      { "text": "Collar", "sound": "" },
+      { "text": "Coral", "sound": "" },
+      { "text": "Colour", "sound": "" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Fill in the blank: The word \"elephant\" has ____ syllables.",
+    "questionSound": "",
+    "options": [
+      { "text": "3", "sound": "" },
+      { "text": "4", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Which word has only one syllable?",
+    "questionSound": "",
+    "options": [
+      { "text": "book", "sound": "" },
+      { "text": "table", "sound": "" },
+      { "text": "banana", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "How many syllables are in the word \"choc-o-late\"?",
+    "questionSound": "",
+    "options": [
+      { "text": "2", "sound": "" },
+      { "text": "3", "sound": "" },
+      { "text": "4", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Hear the word and choose the correct spelling. <br><img width='30%' src='./assests/images/question/rocket.png'><br>",
+    "questionSound": "./assests/sounds/rocket.mp3",
+    "options": [
+      { "text": "Rocket", "sound": "" },
+      { "text": "Rotak", "sound": "" },
+      { "text": "Rokat", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Fill in the blank: The word \"happy\" has ____ syllable/syllables.",
+    "questionSound": "",
+    "options": [
+      { "text": "1", "sound": "" },
+      { "text": "2", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Which word has 2 syllables?",
+    "questionSound": "",
+    "options": [
+      { "text": "tiger", "sound": "" },
+      { "text": "car", "sound": "" },
+      { "text": "elephant", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "How many syllables are in the word \"oc-to-pus\"?",
+    "questionSound": "",
+    "options": [
+      { "text": "2", "sound": "" },
+      { "text": "3", "sound": "" },
+      { "text": "4", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Fill in the blank: The word \"dog\" has ____ syllable(s).",
+    "questionSound": "",
+    "options": [
+      { "text": "1", "sound": "" },
+      { "text": "2", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Hear the word in the options and choose the word which has more than one syllable.",
+    "questionSound": "",
+    "options": [
+      { "text": "cat", "sound": "./assests/sounds/cat.mp3" },
+      { "text": "kitten", "sound": "./assests/sounds/kitten.mp3" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "How many syllables are in the word \"gi-raffe\"?",
+    "questionSound": "",
+    "options": [
+      { "text": "3", "sound": "" },
+      { "text": "1", "sound": "" },
+      { "text": "2", "sound": "" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Which word has 1 syllable?",
+    "questionSound": "",
+    "options": [
+      { "text": "pig", "sound": "" },
+      { "text": "monkey", "sound": "" },
+      { "text": "elephant", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What is a shovel used for?",
+    "questionSound": "",
+    "options": [
+      { "text": "Writing on paper", "sound": "" },
+      { "text": "Digging holes", "sound": "" },
+      { "text": "Climbing trees", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Which sentence correctly uses the word climb?",
+    "questionSound": "",
+    "options": [
+      { "text": "The cat can climb up the tall tree.", "sound": "" },
+      { "text": "He climb the homework on his desk.", "sound": "" },
+      { "text": "She climb a sandwich for lunch.", "sound": "" }
+    ],
+    "answer": 0
+  }
+]
+
+    
+    }
+  ]
+}
